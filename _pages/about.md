@@ -35,6 +35,7 @@ I am always open to academic and industry collaborations. Feel free to reach out
 
 <span class='anchor' id='news'></span>
 # 🔥 News
+- *2026.12*: 🎉 **First-author**: 1 paper ("PanoForcing") accepted at ICLR 2027. Three years later, my second first-author paper is finally in. Sadly, the peer review community is falling apart...
 - *2026.10*: 🎓 Started my Ph.D. in AI at Institute of Science Tokyo, advised by Prof. Rio Yokota.
 - *2026.08*: 💼 Joined Xiaomi Auto as a research intern, developing video super-resolution for **World Model 2.0**.
 - *2026.03*: 💼 Started my internship at Tencent IEG (Game AI Engine Department).
